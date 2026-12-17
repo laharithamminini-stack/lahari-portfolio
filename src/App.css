@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
-/* GLOBAL STYLES */
+/* GLOBAL */
 :root {
     font-family: 'Poppins', sans-serif;
     color: #25213b;
@@ -84,7 +84,7 @@ a {
     transition: 0.3s;
 }
 
-/* HERO SECTION */
+/* HERO */
 .hero {
     min-height: 620px;
     padding: 90px 10%;
@@ -242,7 +242,7 @@ a {
     margin-bottom: 35px;
 }
 
-/* ABOUT SECTION */
+/* ABOUT */
 .about {
     background: #ffffff;
 }
@@ -255,7 +255,7 @@ a {
     font-size: 15px;
 }
 
-/* SKILLS SECTION */
+/* SKILLS */
 .skills {
     background: #faf7ff;
 }
@@ -289,21 +289,25 @@ a {
     box-shadow: 0 12px 30px rgba(161, 61, 240, 0.13);
 }
 
-/* PROJECTS SECTION */
+/* PROJECTS */
 .projects {
     background: #ffffff;
 }
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
 }
 
 .project-card {
+    display: block;
     padding: 35px 25px;
     border-radius: 20px;
     text-align: left;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
     transition: 0.3s;
     box-shadow: 0 8px 25px rgba(50, 30, 90, 0.04);
 }
@@ -349,7 +353,14 @@ a {
     color: #9545d0;
 }
 
-/* EDUCATION SECTION */
+.project-card .project-link {
+    color: #9136d1;
+    font-weight: 700;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+/* EDUCATION */
 .education {
     background: #faf7ff;
 }
@@ -380,7 +391,7 @@ a {
     font-size: 14px;
 }
 
-/* CONTACT SECTION */
+/* CONTACT */
 .contact {
     background: linear-gradient(120deg, #faf4ff, #fff2f8);
 }
@@ -414,7 +425,7 @@ a {
     margin-top: 8px;
 }
 
-/* TABLET RESPONSIVE */
+/* TABLET */
 @media (max-width: 900px) {
     .navbar {
         padding: 18px 5%;
@@ -435,13 +446,9 @@ a {
     .skills-grid {
         grid-template-columns: repeat(2, 1fr);
     }
-
-    .projects-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
 }
 
-/* MOBILE RESPONSIVE */
+/* MOBILE */
 @media (max-width: 650px) {
     .navbar {
         flex-wrap: wrap;

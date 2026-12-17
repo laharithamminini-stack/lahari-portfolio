@@ -25,32 +25,47 @@ function App() {
 
   const projects = [
     {
+      icon: "💻",
+      title: "OIBSIP",
+      description:
+        "Internship project work completed as part of the Oasis Infobyte program.",
+      tech: "Web Development",
+      color: "pink",
+      link: "https://github.com/laharithamminini-stack/OIBSIP"
+    },
+    {
       icon: "🤖",
-      title: "AI JobHub",
-      description: "An AI-powered job platform.",
-      tech: "React • JavaScript",
-      color: "pink"
+      title: "AI Customer Support",
+      description:
+        "An AI-based customer support application.",
+      tech: "React • Spring Boot • AI",
+      color: "blue",
+      link: "https://github.com/laharithamminini-stack/AI-Customer-Support"
     },
     {
-      icon: "🏥",
-      title: "Hospital Management",
-      description: "A web application for hospital management.",
+      icon: "🚗",
+      title: "Ride Sharing",
+      description:
+        "A ride-sharing application project.",
       tech: "Full Stack Development",
-      color: "blue"
+      color: "green",
+      link: "https://github.com/laharithamminini-stack/ride-sharing"
     },
     {
-      icon: "🔐",
-      title: "Password Generator",
-      description: "A tool to generate secure passwords.",
-      tech: "HTML • CSS • JavaScript",
-      color: "green"
+      icon: "⏰",
+      title: "Digital Clock Python",
+      description:
+        "A digital clock application built using Python.",
+      tech: "Python",
+      color: "pink",
+      link: "https://github.com/laharithamminini-stack/digital-clock-python"
     }
   ];
 
   return (
     <div className="portfolio">
 
-      {/* Navigation */}
+      {/* Navbar */}
       <nav className="navbar">
         <a className="logo" href="#home">
           Lahari<span>.</span>
@@ -170,14 +185,12 @@ function App() {
         </h2>
 
         <div className="skills-grid">
-
           {skills.map((skill) => (
             <div className="skill-card" key={skill}>
               <Code size={27} />
               <h3>{skill}</h3>
             </div>
           ))}
-
         </div>
 
       </section>
@@ -194,9 +207,11 @@ function App() {
         </h2>
 
         <div className="projects-grid">
-
           {projects.map((project) => (
-            <div
+            <a
+              href={project.link}
+              target="_blank"
+              rel="noreferrer"
               className={`project-card ${project.color}`}
               key={project.title}
             >
@@ -211,9 +226,12 @@ function App() {
 
               <span>{project.tech}</span>
 
-            </div>
-          ))}
+              <p className="project-link">
+                View on GitHub →
+              </p>
 
+            </a>
+          ))}
         </div>
 
       </section>
@@ -230,7 +248,6 @@ function App() {
         </h2>
 
         <div className="education-card">
-
           <h3>
             B.Tech - Electronics and Communication Engineering
           </h3>
@@ -238,7 +255,6 @@ function App() {
           <p>Ashoka Women's Engineers College</p>
 
           <span>Expected Graduation: 2028</span>
-
         </div>
 
       </section>
@@ -271,7 +287,6 @@ function App() {
 
       {/* Footer */}
       <footer className="footer">
-
         <h3>
           Lahari<span>.</span>
         </h3>
@@ -279,7 +294,6 @@ function App() {
         <p>Designed and developed with ❤️ by Lahari</p>
 
         <p>© 2026 All Rights Reserved.</p>
-
       </footer>
 
     </div>
