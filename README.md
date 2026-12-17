@@ -1,16 +1,93 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+# Personal Portfolio Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Welcome to my personal portfolio! This website showcases my skills, projects, education, and contact information.
 
-## React Compiler
+## Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+https://lahari-portfolio-steel.vercel.app
 
-## Expanding the ESLint configuration
+## About Me
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+I am a B.Tech student specializing in Electronics and Communication Engineering at Ashoka Women's Engineers College.
+
+I am passionate about Full Stack Development, web technologies, and building creative digital experiences.
+
+## Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Lucide React
+
+## Features
+
+- Modern and responsive design
+- About Me section
+- Technical Skills section
+- Projects showcase
+- Education details
+- Contact section
+- GitHub and LinkedIn links
+
+## Projects
+
+### 1. AI JobHub
+An AI-powered job platform.
+
+### 2. Hospital Management System
+A web application for hospital management.
+
+### 3. Password Generator
+A tool to generate secure passwords.
+
+## Education
+
+**B.Tech – Electronics and Communication Engineering**
+
+Ashoka Women's Engineers College
+
+Expected Graduation: 2028
+
+## Contact
+
+- Email: laharithamminini@gmail.com
+- GitHub: https://github.com/laharithamminini-stack
+- LinkedIn: https://www.linkedin.com/in/lahari-thamminini-276645375/
+
+## Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/laharithamminini-stack/lahari-portfolio.git
+```
+
+Open the project folder:
+
+```bash
+cd lahari-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Deployment
+
+Deployed using Vercel.
+
+## Author
+
+Lahari Thamminini
